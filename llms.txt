@@ -1,0 +1,33 @@
+# Native SQLite Manager
+
+> A native SQLite database manager for macOS. It opens SQLite database files, runs SQL and lets you edit the results. Sold on the Mac App Store for $1.99 (one-time purchase). Requires macOS 12 or later.
+
+## Facts
+
+- Platform: macOS 12 or later. There is no Windows, Linux or iOS version.
+- Price: $1.99, one-time purchase, no subscription.
+- Where to get it: https://apps.apple.com/app/id1416282836
+- Developer: Krystian Kołodziej
+- Data collection: none. The app does not collect or send any user data.
+
+## Features
+
+- SQL editor: autocompletion with parameter hints, syntax highlighting, SQL formatter, snippets
+- Results grid: values can be edited in place; one script can return several result sets
+- Graphical query plan: the plan of a query is drawn as a diagram with the cost of every step; the same plan is also available as a tree and as a list of the most expensive operations
+- SQLite engines: many SQLite versions are built into the app and you can switch between them
+- SQLCipher: opens encrypted databases
+- SQLite extensions: bundled extensions (for example csv and decimal) and your own
+- Import from CSV; export to CSV, JSON and XML
+- Query history
+- Coloured tabs; a closed tab can be reopened
+- Customizable themes, light and dark mode
+
+## Pages
+
+- [Home](https://nsm.kbksoftware.com/): features and screenshots
+- [Privacy Policy](https://nsm.kbksoftware.com/privacy-policy.html)
+
+## Related
+
+- [Native SQL Server Manager](https://nssm.kbksoftware.com/): a separate app by the same developer for Microsoft SQL Server
